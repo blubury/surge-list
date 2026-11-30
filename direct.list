@@ -16,9 +16,11 @@ DOMAIN,fpinit.itunes.apple.com
 DOMAIN-SUFFIX,23img.com
 DOMAIN-SUFFIX,t66y.com
 DOMAIN,static.redircdn.com
+DOMAIN-SUFFIX,imgly.net
 
 DOMAIN,fuliba.net
-DOMAIN-SUFFIX,imgly.net
+DOMAIN-SUFFIX,20230618.xyz
+DOMAIN-SUFFIX,sogoucdn.com
 
 DOMAIN,github.githubassets.com
 DOMAIN-SUFFIX,challenges.cloudflare.com
