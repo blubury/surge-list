@@ -14,6 +14,7 @@ DOMAIN-SUFFIX,pki.goog
 
 DOMAIN-SUFFIX,redircdn.com
 DOMAIN-SUFFIX,66img.cc
+DOMAIN-SUFFIX,1024jk.com
 
 DOMAIN-SUFFIX,buzzsprout.com
 DOMAIN-SUFFIX,podcasts.apple.com
@@ -48,3 +49,6 @@ DOMAIN-SUFFIX,nintendo.co.jp
 DOMAIN-SUFFIX,githubusercontent.com
 DOMAIN-SUFFIX,telegram.org
 DOMAIN-SUFFIX,greasyfork.org
+
+DOMAIN-SUFFIX,huarun.win
+
